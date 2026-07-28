@@ -29,6 +29,7 @@
 - 🕵️ **CIA – Competitive Intelligence Agent** *(open-sourcing soon)* – Local-first intel pipeline with git-versioned briefs. Firecrawl + Vector DB + Helicone cost tracking.
 - 🔭 **Brand Intelligence** *(in development)* – SEO for AI answers. Visibility tracking across ChatGPT, Claude, Gemini, Perplexity.
 - 📚 **[PromptStash](https://promptstash.apsolut.dev/dashboard)** – Git, but for prompts. Store, share, subscribe.
+- 🛠️ **[Helpers](https://helpers.apsolut.dev/)** – Commands worth keeping. CLI reference library for Git, Claude Code & friends, WordPress/VIP, HubSpot – searchable offline, favorites stay in your browser.
 - 🎟️ **Real-Time Seat Management** – Reservations that survive nightlife hours (past midnight? handled).
 - 📸 **AI Photo Booth** – Scan QR, upload selfie, get branded AI overlay. Event marketing at vibe-speed.
 - 🎁 **Gamified Advent Calendar** – 24 days of HubSpot-native engagement with LinkedIn gifting automation.
@@ -41,7 +42,8 @@
 
 *Free, self-hosted, solve-my-own-problem utilities. Fork away.*
 
-- 🧠 **[apsolut-cortex](https://github.com/apsolut/apsolut-cortex)** *(latest)* – Persistent Claude Code memory for local dev. MCP-native, remembers what matters across sessions.
+- 🌙 **[night-loop](https://github.com/apsolut/night-loop)** *(WIP)* – Autonomous overnight coding agent for Claude Code. Answer five questions, go to sleep, wake up to a built-and-tested MVP. Docker-jailed, gate-hooked, judge-verified.
+- 🧠 **[apsolut-cortex](https://github.com/apsolut/apsolut-cortex)** – Persistent Claude Code memory for local dev. MCP-native, remembers what matters across sessions.
 - 📊 **[sheetbuddy](https://github.com/apsolut/sheetbuddy)** – Compare two lists, spot the diff. Match on email, ID, customer number – spreadsheet detective work, done.
 - 📋 **[pastekit](https://github.com/apsolut/pastekit)** – Define your copy-paste fields once, click to copy forever. For the person who types the same five things every day.
 - 🔖 **[raindrop-mapping](https://github.com/apsolut/raindrop-mapping)** – Export Raindrop.io bookmarks with full collection + group hierarchy. Your tree, in CSV.
