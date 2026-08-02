@@ -1,0 +1,10 @@
+# Obsidian local prefs (not project data)
+.obsidian/
+.apsolut/
+.claude/
+CLAUDE.md
+# apsolut (davinci): keep the binary folders + their templates, ignore the binaries
+.apsolut/07-files/*
+!.apsolut/07-files/000-template.md
+.apsolut/08-screenshots/*
+!.apsolut/08-screenshots/000-template.md

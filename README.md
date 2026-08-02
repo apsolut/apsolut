@@ -1,6 +1,6 @@
 # Hi, I'm Aleksandar 👋
 
-📍 **Munich ↔ Starnberg** | 🧠 **Marketing Engineer** | 🇪🇺 **EU-hosted by default**
+📍 **Munich ↔ Starnberg** · 💻 **Full-Stack Web Developer → AI Engineering** · 🇪🇺 **EU-hosted by default**
 
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
@@ -15,8 +15,8 @@
 ![n8n](https://img.shields.io/badge/-n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-> **I build the AI tooling marketing and product teams actually use.**
-> 20 years of production web experience – after 15+ years deep in WordPress/WooCommerce, I'm all-in on **Next.js, React, and the LLM stack**. Building the middle layer between marketing and engineering at ludicrous speed.
+> **Full-stack web developer, 20 years in production – now building the AI layer on top.**
+> I didn't pivot into AI, I grew into it: 15+ years of WordPress/WooCommerce taught me how the web is built, Next.js/React/TypeScript is how I build it today, and LLMs are the newest tool on the same workbench. I ship real AI products – agents, RAG pipelines, eval loops – not demos.
 
 ## Currently
 
@@ -26,6 +26,7 @@
 
 ## Current Projects
 
+- 🥊 **[JoyCI](https://demo.joyci.de/)** – Competitive intelligence workspace for whoever you actually sell against: battlecards, live intel feed, win/loss analytics, and the answer to "why pay for you?" before the call moves on. **[Live demo](https://demo.joyci.de/) – no signup**, your own guest workspace in a seeded org.
 - 🕵️ **CIA – Competitive Intelligence Agent** *(open-sourcing soon)* – Local-first intel pipeline with git-versioned briefs. Firecrawl + Vector DB + Helicone cost tracking.
 - 🔭 **Brand Intelligence** *(in development)* – SEO for AI answers. Visibility tracking across ChatGPT, Claude, Gemini, Perplexity.
 - 📚 **[PromptStash](https://promptstash.apsolut.dev/dashboard)** – Git, but for prompts. Store, share, subscribe.
