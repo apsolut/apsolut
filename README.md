@@ -26,8 +26,16 @@
 
 ## Current Projects
 
-- 🥊 **[JoyCI](https://demo.joyci.de/)** – Competitive intelligence workspace for whoever you actually sell against: battlecards, live intel feed, win/loss analytics, and the answer to "why pay for you?" before the call moves on. **[Live demo](https://demo.joyci.de/) – no signup**, your own guest workspace in a seeded org.
-- 🕵️ **CIA – Competitive Intelligence Agent** *(open-sourcing soon)* – Local-first intel pipeline with git-versioned briefs. Firecrawl + Vector DB + Helicone cost tracking.
+- 🥊 **[JoyCI](https://demo.joyci.de/)** – Competitive intelligence workspace. **[Live demo](https://demo.joyci.de/) – no signup.**
+  <details><summary>details</summary>
+
+  Battlecards, live intel feed, win/loss analytics – and the answer to "why pay for you?" before the call moves on. The demo drops you into your own guest workspace in a seeded org; nothing to install, resets nightly.
+  </details>
+- 🕵️ **CIA – Competitive Intelligence Agent** – Local-first intel pipeline *(open-sourcing soon)*.
+  <details><summary>details</summary>
+
+  Git-versioned competitor briefs, built on Firecrawl + Vector DB, with Helicone tracking every token spent.
+  </details>
 - 🔭 **Brand Intelligence** *(in development)* – SEO for AI answers. Visibility tracking across ChatGPT, Claude, Gemini, Perplexity.
 - 📚 **[PromptStash](https://promptstash.apsolut.dev/dashboard)** – Git, but for prompts. Store, share, subscribe.
 - 🛠️ **[Helpers](https://helpers.apsolut.dev/)** – Commands worth keeping. CLI reference library for Git, Claude Code & friends, WordPress/VIP, HubSpot – searchable offline, favorites stay in your browser.
@@ -36,7 +44,8 @@
 - 🎁 **Gamified Advent Calendar** – 24 days of HubSpot-native engagement with LinkedIn gifting automation.
 - 📱 **Smart QR Generator** – One link, right app store, zero device-sniffing headaches.
 - 🏛️ **Balkan Interior Designer** – Regional architecture agent that remodels rooms with structural integrity intact.
-- 🎬 **Personalized Xmas Videos** – Gemini-generated greetings at marketing scale.
+- 🎬 **[Personalized Xmas Videos](https://www.linkedin.com/feed/update/urn:li:activity:7407443154863480832/)** – Gemini-generated greetings at marketing scale.
+- 🏙️ **[City Scene Generator](https://www.linkedin.com/feed/update/urn:li:activity:7402072750023954432/)** – AI-generated city scenes, brand-ready.
 - 🤖 **n8n Competitive Intel Agents** – Decentralized scrapers feeding custom dashboards while I sleep.
 
 ## 🧰 Open-Source Toolbox
