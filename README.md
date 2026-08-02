@@ -35,6 +35,8 @@
   <details><summary>details</summary>
 
   Git-versioned competitor briefs, built on Firecrawl + Vector DB, with Helicone tracking every token spent.
+
+  The bigger idea: **CI for Agents.** The pipeline is agent-first – an [OpenClaw](https://openclaw.ai) or Hermes agent consumes the data and runs scans on its own, or you run them locally yourself. And since everything also syncs to an online DB, a multi-tenant web view for sales teams is on the table – same intel, human-readable.
   </details>
 - 🔭 **Brand Intelligence** *(in development)* – SEO for AI answers. Visibility tracking across ChatGPT, Claude, Gemini, Perplexity.
 - 📚 **[PromptStash](https://promptstash.apsolut.dev/dashboard)** – Git, but for prompts. Store, share, subscribe.
