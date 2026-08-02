@@ -26,18 +26,8 @@
 
 ## Current Projects
 
-- 🥊 **[JoyCI](https://demo.joyci.de/)** – Competitive intelligence workspace. **[Live demo](https://demo.joyci.de/) – no signup.**
-  <details><summary>details</summary>
-
-  Battlecards, live intel feed, win/loss analytics – and the answer to "why pay for you?" before the call moves on. The demo drops you into your own guest workspace in a seeded org; nothing to install, resets nightly.
-  </details>
-- 🕵️ **CIA – Competitive Intelligence Agent** – Local-first intel pipeline *(open-sourcing soon)*.
-  <details><summary>details</summary>
-
-  Git-versioned competitor briefs, built on Firecrawl + Vector DB, with Helicone tracking every token spent.
-
-  The bigger idea: **CI for Agents.** The pipeline is agent-first – an [OpenClaw](https://openclaw.ai) or Hermes agent consumes the data and runs scans on its own, or you run them locally yourself. And since everything also syncs to an online DB, a multi-tenant web view for sales teams is on the table – same intel, human-readable.
-  </details>
+- 🥊 **[JoyCI](https://demo.joyci.de/)** – Competitive intelligence workspace: battlecards, live intel feed, win/loss analytics. **[Live demo](https://demo.joyci.de/ "Your own guest workspace in a seeded org – nothing to install, resets nightly") – no signup.**
+- 🕵️ **CIA – Competitive Intelligence Agent** *(open-sourcing soon)* – **CI for Agents:** local-first pipeline with git-versioned briefs (Firecrawl + Vector DB + Helicone). [OpenClaw](https://openclaw.ai)/Hermes agents consume the intel and run scans autonomously; online DB sync makes a multi-tenant web view for sales the next step.
 - 🔭 **Brand Intelligence** *(in development)* – SEO for AI answers. Visibility tracking across ChatGPT, Claude, Gemini, Perplexity.
 - 📚 **[PromptStash](https://promptstash.apsolut.dev/dashboard)** – Git, but for prompts. Store, share, subscribe.
 - 🛠️ **[Helpers](https://helpers.apsolut.dev/)** – Commands worth keeping. CLI reference library for Git, Claude Code & friends, WordPress/VIP, HubSpot – searchable offline, favorites stay in your browser.
@@ -56,6 +46,9 @@
 
 - 🌙 **[night-loop](https://github.com/apsolut/night-loop)** *(WIP)* – Autonomous overnight coding agent for Claude Code. Answer five questions, go to sleep, wake up to a built-and-tested MVP. Docker-jailed, gate-hooked, judge-verified.
 - 🧠 **[apsolut-cortex](https://github.com/apsolut/apsolut-cortex)** – Persistent Claude Code memory for local dev. MCP-native, remembers what matters across sessions.
+- 🤝 **[apsolut-agents](https://github.com/apsolut/apsolut-agents)** – Multi-agent coding without the framework tax. Claude, Agy, and Grok working in tandem – best code wins.
+- 🥋 **[apsolut-skills](https://github.com/apsolut/apsolut-skills)** – Self-collected, self-evolved Claude Code skills for code and design. My daily `/commands`, shareable.
+- 📜 **[apsolut-seshat](https://github.com/apsolut/apsolut-seshat)** – Mistress of the House of Books, for Claude Code. Scaffolds a project vault: records, measurements, architecture, libraries.
 - 📊 **[sheetbuddy](https://github.com/apsolut/sheetbuddy)** – Compare two lists, spot the diff. Match on email, ID, customer number – spreadsheet detective work, done.
 - 📋 **[pastekit](https://github.com/apsolut/pastekit)** – Define your copy-paste fields once, click to copy forever. For the person who types the same five things every day.
 - 🔖 **[raindrop-mapping](https://github.com/apsolut/raindrop-mapping)** – Export Raindrop.io bookmarks with full collection + group hierarchy. Your tree, in CSV.
