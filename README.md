@@ -15,7 +15,7 @@
 ![n8n](https://img.shields.io/badge/-n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-> **Full-stack web developer, 20 years in production – now building the AI layer on top.**
+> **Full-stack web developer, 18 years in production – now building the AI layer on top.**
 > I didn't pivot into AI, I grew into it: 15+ years of WordPress/WooCommerce taught me how the web is built, Next.js/React/TypeScript is how I build it today, and LLMs are the newest tool on the same workbench. I ship real AI products – agents, RAG pipelines, eval loops – not demos.
 
 ## Currently
@@ -138,7 +138,7 @@
 
 - Marketing Engineer at NiCE Cognigy
 - HubSpot Certified
-- 20 years in production web · 15+ in WordPress/WooCommerce – the foundation, not the destination
+- 18 years in production web · 15+ in WordPress/WooCommerce – the foundation, not the destination
 - Working at the intersection of LLMs, marketing ops, and real-time web
 
 ### Philosophy
