@@ -28,6 +28,7 @@
 
 - 🥊 **[JoyCI](https://www.joyci.de/)** – Competitive intelligence workspace: battlecards, live intel feed, win/loss analytics. **[Live demo](https://www.joyci.de/ "Your own guest workspace in a seeded org – nothing to install, resets nightly") – no signup.**
 - 🕵️ **CIA – Competitive Intelligence Agent** *(open-sourcing soon)* – **CI for Agents:** local-first pipeline with git-versioned briefs (Firecrawl + Vector DB + Helicone). [OpenClaw](https://openclaw.ai)/Hermes agents consume the intel and run scans autonomously; online DB sync makes a multi-tenant web view for sales the next step.
+- 🐦 **[Seenlark](https://seenlark.com/)** *(private beta)* – See how AI platforms see your brand: track mentions, citations, sentiment and share of voice against competitors across ChatGPT, Claude, Gemini and Perplexity, with every answer stored verbatim. Not billed during beta.
 - 🔭 **[AEO Explorer](https://github.com/apsolut/aeo-explorer)** – Open-source Answer Engine Optimization tracker: see how ChatGPT, Perplexity, Claude, Gemini and Grok answer your buyers' questions, and whether they recommend you or a competitor. **[Live showcase](https://www.aeo-explorer.de)**
 - 📚 **[PromptStash](https://promptstash.apsolut.dev/dashboard)** – Git, but for prompts. Store, share, subscribe.
 - 🛠️ **[Helpers](https://helpers.apsolut.dev/)** – Commands worth keeping. CLI reference library for Git, Claude Code & friends, WordPress/VIP, HubSpot – searchable offline, favorites stay in your browser.
