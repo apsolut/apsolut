@@ -32,6 +32,10 @@
 - 🔭 **[AEO Explorer](https://github.com/apsolut/aeo-explorer)** – Open-source Answer Engine Optimization tracker: see how ChatGPT, Perplexity, Claude, Gemini and Grok answer your buyers' questions, and whether they recommend you or a competitor. **[Live showcase](https://www.aeo-explorer.de)**
 - 📚 **[PromptStash](https://promptstash.apsolut.dev/dashboard)** – Git, but for prompts. Store, share, subscribe.
 - 🛠️ **[Helpers](https://helpers.apsolut.dev/)** – Commands worth keeping. CLI reference library for Git, Claude Code & friends, WordPress/VIP, HubSpot – searchable offline, favorites stay in your browser.
+
+<details>
+<summary><b>Earlier work</b> – client and marketing builds</summary>
+
 - 🎟️ **Real-Time Seat Management** – Reservations that survive nightlife hours (past midnight? handled).
 - 📸 **AI Photo Booth** – Scan QR, upload selfie, get branded AI overlay. Event marketing at vibe-speed.
 - 🎁 **Gamified Advent Calendar** – 24 days of HubSpot-native engagement with LinkedIn gifting automation.
@@ -40,6 +44,8 @@
 - 🎬 **[Personalized Xmas Videos](https://www.linkedin.com/feed/update/urn:li:activity:7407443154863480832/)** – Gemini-generated greetings at marketing scale.
 - 🏙️ **[City Scene Generator](https://www.linkedin.com/feed/update/urn:li:activity:7402072750023954432/)** – AI-generated city scenes, brand-ready.
 - 🤖 **n8n Competitive Intel Agents** – Decentralized scrapers feeding custom dashboards while I sleep.
+
+</details>
 
 ## 🧰 Open Source
 
