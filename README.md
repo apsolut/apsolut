@@ -18,11 +18,7 @@
 > **Full-stack web developer, 18 years in production – now building the AI layer on top.**
 > I didn't pivot into AI, I grew into it: 15+ years of WordPress/WooCommerce taught me how the web is built, Next.js/React/TypeScript is how I build it today, and LLMs are the newest tool on the same workbench. I ship real AI products – agents, RAG pipelines, eval loops – not demos.
 
-## Currently
-
-- 💼 **[NiCE Cognigy](https://www.cognigy.com/)** (2023→) – Fullstack developer
-- 🌐 **[Toptal](https://www.toptal.com/)** (2021→) – Freelance full-stack
-- 🤝 **Available for select engagements** – details at **[aleksandarperisic.com](https://aleksandarperisic.com)** (Ship · Cited · Hybrid · In-team)
+🤝 **Available for select engagements** – details at **[aleksandarperisic.com](https://aleksandarperisic.com)** (Ship · Cited · Hybrid · In-team)
 
 ## Current Projects
 
