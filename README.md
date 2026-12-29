@@ -26,7 +26,7 @@
 - 👁️ **[Gledach](https://gledach.de/)** – A shelf of free, MIT-licensed tools that watch things for you on your own machine. First up is **[signal](https://github.com/gledach/signals)**: competitive intelligence your agents can query over MCP, with eleven watchers (feeds, certificate logs, sitemaps, GitHub, answer engines and more) turning what a market publishes into typed, scored data. No account to start, read-only by default.
 - 🐦 **[Seenlark](https://seenlark.com/)** *(private beta)* – See how AI platforms see your brand: track mentions, citations, sentiment and share of voice against competitors across ChatGPT, Claude, Gemini and Perplexity, with every answer stored verbatim. Not billed during beta.
 - 🔭 **[AEO Explorer](https://github.com/apsolut/aeo-explorer)** – Open-source Answer Engine Optimization tracker: see how ChatGPT, Perplexity, Claude, Gemini and Grok answer your buyers' questions, and whether they recommend you or a competitor. **[Live showcase](https://www.aeo-explorer.de)**
-- 📚 **[PromptStash](https://promptstash.apsolut.dev/dashboard)** – Git, but for prompts. Store, share, subscribe.
+- 📚 **PromptStash** *(being reworked, back soon)* – Git, but for prompts. Store, share, subscribe.
 - 🛠️ **[Helpers](https://helpers.apsolut.dev/)** – Commands worth keeping. CLI reference library for Git, Claude Code & friends, WordPress/VIP, HubSpot – searchable offline, favorites stay in your browser.
 
 <details>
