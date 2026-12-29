@@ -96,15 +96,6 @@
 - **Infra:** Vercel, Docker, Coolify – GDPR from day zero, not day 100
 - **Marketing Ops:** HubSpot (certified), n8n
 
-**Where I came from:** WordPress, WooCommerce, PHP – 15+ years of it. Still fluent, rarely nostalgic.
-
-## 🧪 In the Lab
-
-- 📡 **Deep-Signal Marketing Intel** – Triangulating what every data source sees separately. One signal is a hypothesis, three is a trend, six is a story worth taking to the CMO.
-- 🔎 **Answer Engine Optimization (AEO)** – Schema, entity authority, and content patterns that get you cited by ChatGPT/Claude/Gemini/Perplexity – not just ranked by Google.
-- 🌐 **Chrome APIs (Origin Trial)** – Poking at the browser's bleeding edge. On-device AI, new web platform primitives, whatever Chrome ships next – tested before it lands.
-- 📱 **Android + Electron Apps** – Same logic, more surfaces. Web is great; pocket and desktop are next.
-
 ## 🏠 Homelab
 
 *Mini PCs humming in the corner, running my own cloud. Self-hosted by default – the best API is the one you control.*
@@ -114,28 +105,12 @@
 - 🦞 **OpenClaw experiments** – Running [OpenClaw](https://openclaw.ai) on bare metal. Autonomous agents, sandboxed, observed.
 - ✍️ **Local writer agents** – On-device LLMs drafting content. Private data, predictable costs, zero vendor rate limits.
 
-## What I'm Doing
-
-- **Bridging marketing & engineering** – Most "martech" is too marketing or too tech. I build the middle layer.
-- **Cited, not just ranked** – Optimizing for AI answers, not only search results.
-- **Shipping in days, not quarters** – Vibe coding is real; the skill is knowing when to stop.
-- **Privacy-first by reflex** – EU hosting, data-minimal pipelines, GDPR-compliant by construction.
-- **Exploring the agent stack** – RAG, tool use, observability. Watching local LLMs get scary-good.
-
 ## Connect
 
 [![Website](https://img.shields.io/badge/-aleksandarperisic.com-FF5722?style=flat-square&logo=google-chrome&logoColor=white)](https://aleksandarperisic.com)
 [![LinkedIn](https://img.shields.io/badge/-Aleksandar-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/apsolut/)
-[![GitHub](https://img.shields.io/badge/-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/apsolut)
 
 ---
-
-### Recognition
-
-- Marketing Engineer at NiCE Cognigy
-- HubSpot Certified
-- 18 years in production web · 15+ in WordPress/WooCommerce – the foundation, not the destination
-- Working at the intersection of LLMs, marketing ops, and real-time web
 
 ### Philosophy
 
@@ -145,10 +120,8 @@
 <summary>Random Facts</summary>
 
 - Languages: Croatian (native), English (C2), German (A1.2 – fighting the Dativ)
-- Based in 82319 Starnberg, Germany
 - Strong opinions about `data-ga-*` attribute taxonomies and schema.org markup
 - Ask me about `BlogPosting` vs `WebPage` – I have a 40-minute answer
-- Run Claude Code and n8n side-by-side all day
 
 </details>
 
