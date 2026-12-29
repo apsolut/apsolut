@@ -20,7 +20,7 @@
 
 ## Currently
 
-- 💼 **[NiCE Cognigy](https://www.cognigy.com/)** (2023→) – Full-stack web for the conversational AI platform
+- 💼 **[NiCE Cognigy](https://www.cognigy.com/)** (2023→) – Fullstack developer
 - 🌐 **[Toptal](https://www.toptal.com/)** (2021→) – Freelance full-stack
 - 🤝 **Available for select engagements** – details at **[aleksandarperisic.com](https://aleksandarperisic.com)** (Ship · Cited · Hybrid · In-team)
 
