@@ -20,6 +20,8 @@
 
 🤝 **Available for select engagements** – details at **[aleksandarperisic.com](https://aleksandarperisic.com)** (Ship · Cited · Hybrid · In-team)
 
+⚙️ **How I work:** several AIs on one repo (Claude, Codex, Grok and Antigravity), a second model reviewing every change, and tests deciding what ships, not a model's opinion. The setup is open source: **[apsolut-agents](https://github.com/apsolut/apsolut-agents)** and **[Transfusion Factory](https://github.com/apsolut/transfusion-factory)**.
+
 ## Current Projects
 
 - 🥊 **[JoyCI](https://www.joyci.de/)** – Competitive intelligence workspace: battlecards, live intel feed, win/loss analytics. **[Live demo](https://www.joyci.de/ "Your own guest workspace in a seeded org – nothing to install, resets nightly") – no signup.**
@@ -28,6 +30,7 @@
 - 🔭 **[AEO Explorer](https://github.com/apsolut/aeo-explorer)** – Open-source Answer Engine Optimization tracker: see how ChatGPT, Perplexity, Claude, Gemini and Grok answer your buyers' questions, and whether they recommend you or a competitor. **[Live showcase](https://www.aeo-explorer.de)**
 - 📚 **PromptStash** *(being reworked, back soon)* – Git, but for prompts. Store, share, subscribe.
 - 🛠️ **[Helpers](https://helpers.apsolut.dev/)** – Commands worth keeping. CLI reference library for Git, Claude Code & friends, WordPress/VIP, HubSpot – searchable offline, favorites stay in your browser.
+- 📦 **[Drop](https://drop.apsolut.dev/)** – Turn a folder, a zip or a single page into a link that opens in any browser. No sign-up or download for whoever opens it. Runs on Cloudflare Workers and R2.
 
 <details>
 <summary><b>Earlier work</b> – client and marketing builds</summary>
