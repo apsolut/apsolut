@@ -20,7 +20,7 @@
 
 ## Currently
 
-- 💼 **[NiCE Cognigy](https://www.cognigy.com/)** (2023→) – Full-stack web for the conversational AI platform (~$950M acquisition)
+- 💼 **[NiCE Cognigy](https://www.cognigy.com/)** (2023→) – Full-stack web for the conversational AI platform
 - 🌐 **[Toptal](https://www.toptal.com/)** (2021→) – Freelance full-stack
 - 🤝 **Available for select engagements** – details at **[aleksandarperisic.com](https://aleksandarperisic.com)** (Ship · Cited · Hybrid · In-team)
 
@@ -128,7 +128,7 @@
 
 ### Recognition
 
-- Marketing Engineer at NiCE Cognigy (~$950M acquisition)
+- Marketing Engineer at NiCE Cognigy
 - HubSpot Certified
 - 20 years in production web · 15+ in WordPress/WooCommerce – the foundation, not the destination
 - Working at the intersection of LLMs, marketing ops, and real-time web
