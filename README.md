@@ -74,6 +74,8 @@
 ### Web tools & experiments
 
 - 🪟 **[Website migrate compare](https://github.com/apsolut/website-migrate-compare)** – Two websites in one window, half each, moving together: scroll, click and typing on one side are repeated on the other. Built for comparing a rebuilt site with the live one.
+- 🗺️ **[Mood Mapping](https://github.com/gledach/mood-mapping)** – A weather report for feelings: tap how you feel, see how your city feels, find where people are happiest. No accounts, cookies or tracking, runs on Cloudflare's free plan. **[Live demo](https://moodmap.apsolut.dev)**
+- 🍪 **[gledach CMP](https://github.com/gledach/gledach-cmp)** – Small self-hosted consent management platform, an alternative to Cookiebot, Usercentrics and CookieYes, on Cloudflare Workers with consent records stored in the EU. AGPL-3.0.
 - 📊 **[sheetbuddy](https://github.com/apsolut/sheetbuddy)** – Compare two lists, spot the diff. Match on email, ID, customer number – spreadsheet detective work, done. **[Live](https://sheetbuddy.apsolut.dev)**
 - 📋 **[pastekit](https://github.com/apsolut/pastekit)** – Define your copy-paste fields once, click to copy forever. For the person who types the same five things every day. **[Live](https://pastekit.apsolut.dev)**
 - 🔖 **[raindrop-mapping](https://github.com/apsolut/raindrop-mapping)** – Export Raindrop.io bookmarks with full collection + group hierarchy. Your tree, in CSV.
